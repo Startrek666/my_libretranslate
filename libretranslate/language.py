@@ -9,6 +9,7 @@ __languages = None
 aliases = {
     'pb': 'pt-BR',
     'zh': 'zh-Hans',
+    'cm': 'zh-Hans',
     'zt': 'zh-Hant',
 }
 rev_aliases = {v.lower(): k for k, v in aliases.items()}

@@ -698,6 +698,12 @@ def create_app(args):
             text_format = request.values.get("format")
             num_alternatives = request.values.get("alternatives", 0)
 
+        from . import language
+        if source_lang == 'cm':
+            source_lang = 'zh'
+        if target_lang == 'cm':
+            target_lang = 'zh'
+            
         if not q:
             abort(400, description=_("Invalid request: missing %(name)s parameter", name='q'))
         if not source_lang:
